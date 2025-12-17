@@ -1,0 +1,120 @@
+
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Roboto', sans-serif;
+    min-height: 100vh;
+    background-image: url("background.jpg");
+    background-size: cover;
+    background-position: center;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: transparent;
+    backdrop-filter: blur(200px);
+    border-radius: 20px;
+    padding: 50px;
+    color: rgb(165, 253, 247);
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 5.0);
+    border-bottom: 1px solid aqua;
+    border-top: 1px solid aqua;
+    width: 400px;
+}
+
+.hidden { display: none; }
+
+.start-screen { text-align: center; }
+
+.btn {
+  background: linear-gradient(45deg, #088596, #03323a);
+  color: white;
+  border: none;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 5.0);
+  padding: 12px 18px;
+  margin-top: 30px;
+  border-radius: 8px;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.08); }
+  100% { transform: scale(1.05); }
+}
+
+.btn:hover {
+  animation: pulse 0.3s ease-in-out;
+  background: linear-gradient(45deg, #035b66, #03323a);
+}
+
+.quiz-title {
+  text-align: center;
+  font-size: 40px;
+  color: aqua;
+  border-top: 2px solid #020744;
+  border-bottom: 2px solid #020744;
+  padding-bottom: 10px;
+  padding-top: 10px;
+}
+
+.question {
+  font-size: 22px;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  color: rgb(179, 240, 240);
+}
+
+.options button {
+  width: 100%;
+  text-align: center;
+  padding: 12px;
+  margin: 8px 0;
+  border-radius: 8px;
+  border: 1px solid #85dada;
+  background: #020744;
+  color: #e8f5f5;
+  cursor: pointer;
+  font-size: 15px;
+  transition: background-color 0.2s, transform 0.2s, box-shadow 0.2s; 
+}
+
+.options button:hover {
+  background: #054563;
+  transform: scale(1.05);
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.correct::before { content: "✓ "; }
+.wrong::before { content: "✗ "; }
+
+.correct { background: #03ccf0 !important; color: white; }
+.wrong { background: #02434d !important; color: white; }
+
+.final-score {
+  text-align: center;
+  font-size: 24px;
+  margin-top: 25px;
+  font-weight: bold;
+  color: #cc95f1;
+}
+
+#restart-btn {
+  display: block;
+  margin: 20px auto 0 auto;
+  opacity: 0;
+  transition: opacity 0.5s ease, transform 0.5s ease;
+  transform: translateY(20px);
+}
+
+#restart-btn.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+

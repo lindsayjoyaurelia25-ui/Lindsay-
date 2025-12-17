@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HTML Quiz Master</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet" />
+
+  <!-- External CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="container">
+    <div id="start-screen" class="start-screen">
+      <h1>Welcome to the HTML Quiz!</h1>
+      <p>Test your knowledge of HTML with 10 engaging questions.</p>
+      <button id="start-button" class="btn">Start Quiz</button>
+    </div>
+
+    <div id="quiz" class="quiz hidden">
+      <h2 class="quiz-title">HTML Quiz</h2>
+      <div class="question-section">
+        <div id="question" class="question"></div>
+        <div id="options" class="options"></div>
+      </div>
+      <div id="feedback" class="feedback"></div>
+      <button id="next-btn" class="btn hidden">Next Question</button>
+      <div id="final-score" class="final-score hidden"></div>
+      <button id="restart-btn" class="btn hidden">Restart Quiz</button>
+    </div>
+  </div>
+
+  <!-- External JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
+
